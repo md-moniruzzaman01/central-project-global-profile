@@ -1,0 +1,76 @@
+{
+  "userId": "65123abcdef1234567890123",
+  "fingerId": "FINGER123456",
+  "name": "John Doe",
+  "email": "john.doe@example.com",
+  "phone": "+880123456789",
+  "gender": "Male",
+  "dateOfBirth": "1990-05-20",
+  "bloodGroup": "A+",
+  "role": "employee",
+  "address": {
+    "street": "123 Main Street",
+    "city": "Dhaka",
+    "state": "Dhaka",
+    "zip": "1207",
+    "country": "Bangladesh"
+  },
+  "employeeDetails": {
+    "profileImage": "https://cdn.example.com/profiles/john.jpg",
+    "coverImage": "https://cdn.example.com/covers/john-cover.jpg",
+    "resumeUrl": "https://cdn.example.com/docs/john-resume.pdf",
+    "resignLetterUrl": "",
+    "nidFrontUrl": "https://cdn.example.com/docs/nid-front.jpg",
+    "nidBackUrl": "https://cdn.example.com/docs/nid-back.jpg",
+    "additionalDocs": [
+      { "title": "Training Certificate", "url": "https://cdn.example.com/docs/training.pdf", "category": "certificate" }
+    ],
+    "nid": "1234567890",
+    "position": "Software Engineer",
+    "department": "IT",
+    "joinDate": "2022-01-15T00:00:00.000Z",
+    "resignDate": null,
+    "status": "active",
+    "emergencyContact": { "name": "Jane Doe", "phone": "+8801987654321", "relation": "Wife" },
+    "bankAccount": { "bankName": "ABC Bank", "accountNumber": "0123456789", "branch": "Dhaka Main" },
+    "salaryInfo": { "baseSalary": 50000, "bonuses": 5000, "deductions": 2000, "currency": "BDT" },
+    "score": 95,
+    "certificates": [
+      { "title": "AWS Certified Developer", "issuer": "Amazon", "issueDate": "2023-03-15T00:00:00.000Z", "expiryDate": "2026-03-15T00:00:00.000Z", "fileUrl": "https://cdn.example.com/docs/aws-cert.pdf" }
+    ],
+    "reviews": [
+      { "reviewerId": "65123abcdef1234567890456", "comment": "Excellent performance!", "rating": 5, "createdAt": "2024-10-01T00:00:00.000Z" }
+    ],
+    "workingDays": ["Sunday","Monday","Tuesday","Wednesday","Thursday"],
+    "workingHours": { "start": "09:00", "end": "18:00" },
+    "totalLogins": 120,
+    "lastLoginAt": "2025-10-26T07:30:00.000Z",
+    "lastLogoutAt": "2025-10-26T16:30:00.000Z",
+    "currentStatus": "offline",
+    "deviceInfo": { "lastDevice": "Laptop", "lastIP": "192.168.1.10" },
+    "loginHistory": [
+      { "loginAt": "2025-10-25T07:30:00.000Z", "logoutAt": "2025-10-25T16:30:00.000Z", "ipAddress": "192.168.1.10", "device": "Laptop", "location": "Dhaka" }
+    ]
+  },
+  "customerDetails": {
+    "customerType": "partner",
+    "companyName": "ABC Pvt Ltd",
+    "contactPerson": "Mr. Rahim",
+    "companyAddress": "45 Industrial Area, Dhaka",
+    "taxNumber": "TAX123456",
+    "billingCycle": "monthly",
+    "creditLimit": 100000,
+    "paymentTerms": "30 days",
+    "servicesTaken": [
+      { "serviceId": "65123abcdef1234567890999", "serviceType": "courier", "details": "Laptop shipment", "amount": 500, "status": "completed", "date": "2025-10-10T00:00:00.000Z" },
+      { "serviceId": "65123abcdef1234567890888", "serviceType": "repair", "details": "Monitor repair", "amount": 200, "status": "active", "date": "2025-10-20T00:00:00.000Z" }
+    ]
+  },
+  "adminDetails": {
+    "accessLevel": "manager",
+    "permissions": ["read_reports","manage_employees","approve_requests"],
+    "notes": "Responsible for IT department management"
+  },
+  "createdAt": "2025-01-01T08:00:00.000Z",
+  "updatedAt": "2025-10-26T08:00:00.000Z"
+}
